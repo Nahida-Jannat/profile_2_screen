@@ -243,7 +243,7 @@ class ProfileScreen extends StatelessWidget {
                       Text(
                         'Nahida Jannat Mayouree',
                         style: const TextStyle(
-                          fontSize: 24,
+                          fontSize: 20,
                           fontWeight: FontWeight.bold,
                           color: Colors.blue,
                         ),
@@ -260,78 +260,6 @@ class ProfileScreen extends StatelessWidget {
                       ),
 
                       const SizedBox(height: 20),
-
-                      // Supervisor Information
-                      Container(
-                        padding: const EdgeInsets.all(15),
-                        decoration: BoxDecoration(
-                          color: Colors.blue.shade50,
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(
-                            color: Colors.blue.shade200,
-                            width: 1,
-                          ),
-                        ),
-                        child: Column(
-                          children: [
-                            Text(
-                              'Supervisor',
-                              style: TextStyle(
-                                fontSize: 16,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.blue.shade800,
-                              ),
-                            ),
-                            const SizedBox(height: 10),
-                            Text(
-                              'Mir Md Mosarof Hossan Showrav',
-                              style: TextStyle(
-                                fontSize: 18,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.blue.shade900,
-                              ),
-                              textAlign: TextAlign.center,
-                            ),
-                            const SizedBox(height: 5),
-                            Text(
-                              'Software Developer & Supervisor',
-                              style: TextStyle(
-                                fontSize: 15,
-                                color: Colors.blue.shade700,
-                              ),
-                            ),
-                            const SizedBox(height: 5),
-                            Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Icon(
-                                  Icons.business,
-                                  size: 16,
-                                  color: Colors.blue.shade600,
-                                ),
-                                const SizedBox(width: 5),
-                                Text(
-                                  'Join Venture AI (JVAI)',
-                                  style: TextStyle(
-                                    fontSize: 15,
-                                    fontWeight: FontWeight.w500,
-                                    color: Colors.blue.shade800,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ],
-                        ),
-                      ),
-
-                      const SizedBox(height: 20),
-
-                      // Divider
-                      Divider(
-                        height: 30,
-                        thickness: 1,
-                        color: Colors.grey.shade300,
-                      ),
 
                       // Bio Section
                       const SizedBox(height: 10),
@@ -361,7 +289,7 @@ class ProfileScreen extends StatelessWidget {
                         child: const Text(
                           'I am a passionate Flutter developer with a keen interest in creating beautiful and functional mobile applications. Currently learning advanced Flutter concepts and exploring the world of cross-platform development.',
                           style: TextStyle(
-                            fontSize: 16,
+                            fontSize: 12,
                             height: 1.5,
                             color: Colors.black87,
                           ),
